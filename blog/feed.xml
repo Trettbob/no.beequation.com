@@ -5,8 +5,38 @@
     <link>https://no.beequation.com/blog/</link>
     <description>Nyheter, matteideer og nye veiledninger fra Beequation.</description>
     <language>nb</language>
-    <lastBuildDate>Mon, 19 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 02 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://no.beequation.com/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Gange tosifrede tall i hodet: metoder og oppgaver med fasit</title>
+      <link>https://no.beequation.com/learn/multiply-two-digit-numbers-mentally.html?utm_source=rss</link>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Lær å gange tosifrede tall i hodet med oppdeling, avrunding, dobling og halvering eller kvadrater. Utregnede eksempler og åtte oppgaver med fasit.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://no.beequation.com/learn/multiply-two-digit-numbers-mentally.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>Grubliser for elever som blir tidlig ferdige – med fasit</title>
+      <link>https://no.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html?utm_source=rss</link>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Sju mattenøtter for 1.–7. trinn med oppgavekort, hint, ekstra utfordringer og forklart fasit. Klare til bruk når elevene er ferdige med arbeidet.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://no.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>Gratis matteoppgaver med stor skrift og punktskrift</title>
+      <link>https://no.beequation.com/learn/accessible-maths-worksheets.html?utm_source=rss</link>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Velg gratis oppgaveark i stor skrift, lesevennlig PDF, norsk punktskrift eller EPUB. Praktiske råd om utskrift, taktile bilder og kontroll før bruk.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://no.beequation.com/learn/accessible-maths-worksheets.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
     <item>
       <title>Bli raskere i hoderegning: metoder og øving for voksne</title>
       <link>https://no.beequation.com/learn/get-faster-at-mental-maths.html?utm_source=rss</link>
